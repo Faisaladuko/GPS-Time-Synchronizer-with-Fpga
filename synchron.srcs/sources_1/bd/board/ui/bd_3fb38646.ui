@@ -1,0 +1,47 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_Layers":"/clk_wiz_0_timing_clk:true|",
+   "Default View_ScaleFactor":"0.272047",
+   "Default View_TopLeft":"-1412,-526",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeOthers":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Interfaces View_Layers":"/clk_wiz_0_timing_clk:false|",
+   "Interfaces View_ScaleFactor":"0.8",
+   "Interfaces View_TopLeft":"-80,-44",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_clk_100MHz -pg 1 -lvl 2 -x 610 -y -150 -defaultsOSRD -top
+preplace port port-id_locked_0 -pg 1 -lvl 6 -x 1740 -y 0 -defaultsOSRD
+preplace port port-id_sys_clk_0 -pg 1 -lvl 6 -x 1740 -y 20 -defaultsOSRD
+preplace port port-id_reset -pg 1 -lvl 2 -x 590 -y -150 -defaultsOSRD -top
+preplace inst clk_wiz_0 -pg 1 -lvl 4 -x 1190 -y 20 -defaultsOSRD
+preplace inst clock_divider_0 -pg 1 -lvl 3 -x 900 -y 90 -defaultsOSRD
+preplace inst timebase_counter_0 -pg 1 -lvl 4 -x 1190 -y 190 -defaultsOSRD
+preplace inst ppus_generator_0 -pg 1 -lvl 3 -x 900 -y 360 -defaultsOSRD
+preplace inst pps_capture_0 -pg 1 -lvl 5 -x 1540 -y 120 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 2 -x 490 -y 250 -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 1 -x 80 -y 360 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 3 -x 900 -y 230 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 1 -x 80 -y 170 -defaultsOSRD
+preplace inst rst_clk_wiz_0_100M -pg 1 -lvl 5 -x 1540 -y 300 -defaultsOSRD
+preplace netloc clk_100MHz_1 1 2 2 730 0 1040J
+preplace netloc clk_wiz_0_locked 1 4 2 1370J 0 N
+preplace netloc clk_wiz_0_timing_clk 1 2 3 780 -70 NJ -70 1340
+preplace netloc clock_divider_0_clk_1mhz 1 2 2 770 20 1020
+preplace netloc reset_3_1 1 2 3 760 10 1030J 280 N
+preplace netloc microblaze_0_Clk 1 1 4 240 340 750 430 1040J 270 1350
+preplace netloc rst_clk_wiz_0_100M_mb_reset 1 1 5 250 450 NJ 450 NJ 450 NJ 450 1720
+preplace netloc rst_clk_wiz_0_100M_bus_struct_reset 1 2 4 780 440 NJ 440 NJ 440 1710
+preplace netloc mdm_1_debug_sys_rst 1 1 4 240J -60 NJ -60 NJ -60 1360
+preplace netloc microblaze_0_dlmb_1 1 2 1 730 200n
+preplace netloc microblaze_0_ilmb_1 1 2 1 740 220n
+preplace netloc microblaze_0_debug 1 1 1 230 160n
+levelinfo -pg 1 -90 80 490 900 1190 1540 1740
+pagesize -pg 1 -db -bbox -sgen -220 -280 1860 500
+"
+}
+{
+   "da_board_cnt":"1",
+   "da_mb_cnt":"1"
+}
