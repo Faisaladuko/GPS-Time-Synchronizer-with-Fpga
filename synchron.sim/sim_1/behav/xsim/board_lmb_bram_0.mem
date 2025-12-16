@@ -1,0 +1,16 @@
+// Mem file initialization records.
+//
+// SW Build 6233196 on Thu Sep 11 21:27:30 MDT 2025
+// Vivado v2025.1.1 (64-bit)
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+// Created on Sunday December 14, 2025 - 01:58:35 pm, from:
+//
+//     Map file     - c:\Users\Faisal\synchron\synchron.gen\sources_1\bd\board\board.bmm
+//     Data file(s) - c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_microblaze_0_3/data/mb_bootloop_le.elf
+//
+// Address space 'board_microblaze_0.board_microblaze_0_local_memory_lmb_bram_32K_12_ADDR_SPACE', bit lane [31:0].
+//
+// Bus width = 32 bits, number of bus blocks = 1.
+
+@00000000
+    B8000000

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1.1 (64-bit)
+# SW Build 6233196 on Thu Sep 11 21:27:30 MDT 2025
+# IP Build 6232796 on Fri Sep 12 01:46:16 MDT 2025
+# SharedData Build 6233195 on Thu Sep 11 17:56:43 MDT 2025
+# Start of session at: Mon Dec 15 11:22:05 2025
+# Process ID         : 16112
+# Current directory  : C:/Users/Faisal/synchron/synchron.runs/impl_1
+# Command line       : vivado.exe -log board_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source board_wrapper.tcl -notrace
+# Log file           : C:/Users/Faisal/synchron/synchron.runs/impl_1/board_wrapper.vdi
+# Journal file       : C:/Users/Faisal/synchron/synchron.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-44QBMCF
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz
+# CPU Frequency      : 2995 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 21184 MB
+# Swap memory        : 9381 MB
+# Total Virtual      : 30565 MB
+# Available Virtual  : 1772 MB
+#-----------------------------------------------------------
+source board_wrapper.tcl -notrace

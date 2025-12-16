@@ -1,7 +1,7 @@
 -- =============================================================================
 -- File:        ppus_generator.vhd
 -- Project:     FPGA-Based GPS Time Synchronization
--- Author:      [Your Name]
+-- Author:      Faisal 
 -- Created:     2025
 -- Description:
 --   Generates a 1 Pulse Per Microsecond (1PPuS) output signal.

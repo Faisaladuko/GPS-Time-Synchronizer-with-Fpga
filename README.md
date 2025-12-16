@@ -236,20 +236,88 @@ Edit `synchron.srcs/constrs_1/new/contrainsts.xdc` to match your board connectio
 
 ## Troubleshooting
 
+### Time Stays Constant / Debug Logs Show No Progress
+
+**Symptoms:**
+- Software reads show `current_time` not incrementing
+- Time appears frozen or advances very slowly
+- PPS capture works but timebase doesn't update
+
+**Root Causes & Solutions:**
+
+1. **Clock Routing Issue (Most Common)**
+   - **Problem**: The 1 MHz clock (`clk_1mhz`) is not reaching `timebase_counter`
+   - **Check**: In block design, verify `hardware_pll_0/clk_1mhz` input is connected
+   - **Solution**: Ensure `nco_msb` output from clock divider is routed to `timebase_counter/clk_1mhz`
+   - **Debug**: Use ILA (Integrated Logic Analyzer) to probe `clk_1mhz` signal - it should toggle every 1 µs
+
+2. **Phase Error Never Updated**
+   - **Problem**: Software not writing `phase_error` to PLL registers
+   - **Check**: Verify software reads `pps_valid` flag and calculates phase error
+   - **Solution**: Add debug prints in software:
+     ```c
+     printf("current_time = %llu us\n", read_current_time());
+     printf("pps_valid = %d\n", read_pps_valid());
+     printf("phase_error = %d\n", phase_error);
+     ```
+   - **Expected**: `phase_error` should be non-zero after first PPS
+
+3. **PLL Not Enabled**
+   - **Problem**: `enable_pll` register is 0
+   - **Check**: Read PLL enable register value
+   - **Solution**: Write `1` to `PLL_ENABLE` register in software initialization
+
+4. **Adjustment Calculation Overflow**
+   - **Problem**: Signed arithmetic overflow in `timebase_counter.vhd`
+   - **Check**: Monitor `adjust` signal value in simulation
+   - **Solution**: Ensure `phase_error` stays within ±2^20 microseconds (±1 second)
+
+**Diagnostic Steps:**
+
+1. **Add Debug Signals in VHDL:**
+   ```vhdl
+   -- In timebase_counter.vhd entity
+   debug_usec : out STD_LOGIC_VECTOR(19 downto 0);
+   debug_sec  : out STD_LOGIC_VECTOR(43 downto 0);
+   
+   -- In architecture
+   debug_usec <= std_logic_vector(usec);
+   debug_sec  <= std_logic_vector(sec);
+   ```
+
+2. **Expose via AXI Registers:**
+   - Map debug signals to readable registers
+   - Read from software to verify counter increments
+
+3. **Force Test Adjustment:**
+   ```vhdl
+   signal adjust : SIGNED(31 downto 0) := to_signed(10, 32); -- Test value
+   ```
+   - If time advances faster, PLL logic works
+   - Issue is in software phase error calculation
+
+4. **Use Vivado ILA:**
+   - Probe: `clk_1mhz`, `usec`, `sec`, `adjust`, `pps_valid`
+   - Trigger on `pps_valid` rising edge
+   - Verify counter increments every clock cycle
+
 ### PPS Not Detected
 - Verify GPS module has fix (LED indicator)
 - Check pin assignment in constraints file
 - Ensure 3.3V logic levels (Basys 3 is not 5V tolerant)
+- Check `pps_valid` and `holdover` flags via AXI registers
 
-### Time Diverges
+### Time Diverges Over Time
 - Check PLL gains (too high → oscillation, too low → slow convergence)
 - Verify 1 MHz clock is stable (use ILA to probe)
 - Confirm `phase_error` calculation in software
+- Typical convergence: phase_error should approach 0 within 30-60 seconds
 
 ### Synthesis Errors
 - Ensure all IP cores are up to date
 - Regenerate block design output products
 - Check VHDL syntax (IEEE.NUMERIC_STD.ALL required)
+- Verify clock constraints in `.xdc` file
 
 ## Future Enhancements
 

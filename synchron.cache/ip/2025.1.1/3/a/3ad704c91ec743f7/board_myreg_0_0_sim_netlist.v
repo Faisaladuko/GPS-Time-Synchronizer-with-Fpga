@@ -1,0 +1,1165 @@
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+// Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+// --------------------------------------------------------------------------------
+// Tool Version: Vivado v.2025.1.1 (win64) Build 6233196 Thu Sep 11 21:27:30 MDT 2025
+// Date        : Fri Dec 12 17:53:35 2025
+// Host        : DESKTOP-44QBMCF running 64-bit major release  (build 9200)
+// Command     : write_verilog -force -mode funcsim -rename_top decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix -prefix
+//               decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_ board_myreg_0_0_sim_netlist.v
+// Design      : board_myreg_0_0
+// Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
+//               or synthesized. This netlist cannot be used for SDF annotated simulation.
+// Device      : xc7a35tcpg236-1
+// --------------------------------------------------------------------------------
+`timescale 1 ps / 1 ps
+
+(* CHECK_LICENSE_TYPE = "board_myreg_0_0,myreg,{}" *) (* downgradeipidentifiedwarnings = "yes" *) (* x_core_info = "myreg,Vivado 2025.1.1" *) 
+(* NotValidForBitStream *)
+module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix
+   (Input1,
+    Input2,
+    Input3,
+    Input4,
+    s00_axi_aclk,
+    s00_axi_aresetn,
+    s00_axi_awaddr,
+    s00_axi_awprot,
+    s00_axi_awvalid,
+    s00_axi_awready,
+    s00_axi_wdata,
+    s00_axi_wstrb,
+    s00_axi_wvalid,
+    s00_axi_wready,
+    s00_axi_bresp,
+    s00_axi_bvalid,
+    s00_axi_bready,
+    s00_axi_araddr,
+    s00_axi_arprot,
+    s00_axi_arvalid,
+    s00_axi_arready,
+    s00_axi_rdata,
+    s00_axi_rresp,
+    s00_axi_rvalid,
+    s00_axi_rready);
+  input [63:0]Input1;
+  input [63:0]Input2;
+  input [0:0]Input3;
+  input [0:0]Input4;
+  (* x_interface_info = "xilinx.com:signal:clock:1.0 S00_AXI_CLK CLK" *) (* x_interface_mode = "slave S00_AXI_CLK" *) (* x_interface_parameter = "XIL_INTERFACENAME S00_AXI_CLK, ASSOCIATED_BUSIF S00_AXI, ASSOCIATED_RESET s00_axi_aresetn, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN /clk_wiz_0_clk_out1, INSERT_VIP 0" *) input s00_axi_aclk;
+  (* x_interface_info = "xilinx.com:signal:reset:1.0 S00_AXI_RST RST" *) (* x_interface_mode = "slave S00_AXI_RST" *) (* x_interface_parameter = "XIL_INTERFACENAME S00_AXI_RST, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input s00_axi_aresetn;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI AWADDR" *) (* x_interface_mode = "slave S00_AXI" *) (* x_interface_parameter = "XIL_INTERFACENAME S00_AXI, WIZ_DATA_WIDTH 32, WIZ_NUM_REG 6, SUPPORTS_NARROW_BURST 0, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 5, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 1, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN /clk_wiz_0_clk_out1, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0" *) input [4:0]s00_axi_awaddr;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI AWPROT" *) input [2:0]s00_axi_awprot;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI AWVALID" *) input s00_axi_awvalid;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI AWREADY" *) output s00_axi_awready;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI WDATA" *) input [31:0]s00_axi_wdata;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI WSTRB" *) input [3:0]s00_axi_wstrb;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI WVALID" *) input s00_axi_wvalid;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI WREADY" *) output s00_axi_wready;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI BRESP" *) output [1:0]s00_axi_bresp;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI BVALID" *) output s00_axi_bvalid;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI BREADY" *) input s00_axi_bready;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI ARADDR" *) input [4:0]s00_axi_araddr;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI ARPROT" *) input [2:0]s00_axi_arprot;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI ARVALID" *) input s00_axi_arvalid;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI ARREADY" *) output s00_axi_arready;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI RDATA" *) output [31:0]s00_axi_rdata;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI RRESP" *) output [1:0]s00_axi_rresp;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI RVALID" *) output s00_axi_rvalid;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI RREADY" *) input s00_axi_rready;
+
+  wire \<const0> ;
+  wire [63:0]Input1;
+  wire [63:0]Input2;
+  wire [0:0]Input3;
+  wire [0:0]Input4;
+  wire s00_axi_aclk;
+  wire [4:0]s00_axi_araddr;
+  wire s00_axi_aresetn;
+  wire s00_axi_arready;
+  wire s00_axi_arvalid;
+  wire s00_axi_awready;
+  wire s00_axi_awvalid;
+  wire s00_axi_bready;
+  wire s00_axi_bvalid;
+  wire [31:0]s00_axi_rdata;
+  wire s00_axi_rready;
+  wire s00_axi_rvalid;
+  wire s00_axi_wready;
+  wire s00_axi_wvalid;
+
+  assign s00_axi_bresp[1] = \<const0> ;
+  assign s00_axi_bresp[0] = \<const0> ;
+  assign s00_axi_rresp[1] = \<const0> ;
+  assign s00_axi_rresp[0] = \<const0> ;
+  GND GND
+       (.G(\<const0> ));
+  decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_myreg U0
+       (.Input1(Input1),
+        .Input2(Input2),
+        .Input3(Input3),
+        .Input4(Input4),
+        .axi_arready_reg(s00_axi_arready),
+        .axi_awready_reg(s00_axi_awready),
+        .axi_rvalid_reg(s00_axi_rvalid),
+        .s00_axi_aclk(s00_axi_aclk),
+        .s00_axi_araddr(s00_axi_araddr[4:2]),
+        .s00_axi_aresetn(s00_axi_aresetn),
+        .s00_axi_arvalid(s00_axi_arvalid),
+        .s00_axi_awvalid(s00_axi_awvalid),
+        .s00_axi_bready(s00_axi_bready),
+        .s00_axi_bvalid(s00_axi_bvalid),
+        .s00_axi_rdata(s00_axi_rdata),
+        .s00_axi_rready(s00_axi_rready),
+        .s00_axi_wready(s00_axi_wready),
+        .s00_axi_wvalid(s00_axi_wvalid));
+endmodule
+
+module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_myreg
+   (axi_awready_reg,
+    axi_arready_reg,
+    axi_rvalid_reg,
+    s00_axi_rdata,
+    s00_axi_bvalid,
+    s00_axi_wready,
+    s00_axi_wvalid,
+    s00_axi_awvalid,
+    s00_axi_aclk,
+    s00_axi_arvalid,
+    s00_axi_rready,
+    s00_axi_araddr,
+    Input4,
+    Input3,
+    Input2,
+    Input1,
+    s00_axi_bready,
+    s00_axi_aresetn);
+  output axi_awready_reg;
+  output axi_arready_reg;
+  output axi_rvalid_reg;
+  output [31:0]s00_axi_rdata;
+  output s00_axi_bvalid;
+  output s00_axi_wready;
+  input s00_axi_wvalid;
+  input s00_axi_awvalid;
+  input s00_axi_aclk;
+  input s00_axi_arvalid;
+  input s00_axi_rready;
+  input [2:0]s00_axi_araddr;
+  input [0:0]Input4;
+  input [0:0]Input3;
+  input [63:0]Input2;
+  input [63:0]Input1;
+  input s00_axi_bready;
+  input s00_axi_aresetn;
+
+  wire [63:0]Input1;
+  wire [63:0]Input2;
+  wire [0:0]Input3;
+  wire [0:0]Input4;
+  wire axi_arready_reg;
+  wire axi_awready_reg;
+  wire axi_rvalid_reg;
+  wire s00_axi_aclk;
+  wire [2:0]s00_axi_araddr;
+  wire s00_axi_aresetn;
+  wire s00_axi_arvalid;
+  wire s00_axi_awvalid;
+  wire s00_axi_bready;
+  wire s00_axi_bvalid;
+  wire [31:0]s00_axi_rdata;
+  wire s00_axi_rready;
+  wire s00_axi_wready;
+  wire s00_axi_wvalid;
+
+  decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_myreg_slave_lite_v1_0_S00_AXI myreg_slave_lite_v1_0_S00_AXI_inst
+       (.Input1(Input1),
+        .Input2(Input2),
+        .Input3(Input3),
+        .Input4(Input4),
+        .axi_arready_reg_0(axi_arready_reg),
+        .axi_awready_reg_0(axi_awready_reg),
+        .axi_rvalid_reg_0(axi_rvalid_reg),
+        .s00_axi_aclk(s00_axi_aclk),
+        .s00_axi_araddr(s00_axi_araddr),
+        .s00_axi_aresetn(s00_axi_aresetn),
+        .s00_axi_arvalid(s00_axi_arvalid),
+        .s00_axi_awvalid(s00_axi_awvalid),
+        .s00_axi_bready(s00_axi_bready),
+        .s00_axi_bvalid(s00_axi_bvalid),
+        .s00_axi_rdata(s00_axi_rdata),
+        .s00_axi_rready(s00_axi_rready),
+        .s00_axi_wready(s00_axi_wready),
+        .s00_axi_wvalid(s00_axi_wvalid));
+endmodule
+
+module decalper_eb_ot_sdeen_pot_pi_dehcac_xnilix_myreg_slave_lite_v1_0_S00_AXI
+   (axi_awready_reg_0,
+    axi_arready_reg_0,
+    axi_rvalid_reg_0,
+    s00_axi_rdata,
+    s00_axi_bvalid,
+    s00_axi_wready,
+    s00_axi_wvalid,
+    s00_axi_awvalid,
+    s00_axi_aclk,
+    s00_axi_arvalid,
+    s00_axi_rready,
+    s00_axi_araddr,
+    Input4,
+    Input3,
+    Input2,
+    Input1,
+    s00_axi_bready,
+    s00_axi_aresetn);
+  output axi_awready_reg_0;
+  output axi_arready_reg_0;
+  output axi_rvalid_reg_0;
+  output [31:0]s00_axi_rdata;
+  output s00_axi_bvalid;
+  output s00_axi_wready;
+  input s00_axi_wvalid;
+  input s00_axi_awvalid;
+  input s00_axi_aclk;
+  input s00_axi_arvalid;
+  input s00_axi_rready;
+  input [2:0]s00_axi_araddr;
+  input [0:0]Input4;
+  input [0:0]Input3;
+  input [63:0]Input2;
+  input [63:0]Input1;
+  input s00_axi_bready;
+  input s00_axi_aresetn;
+
+  wire \FSM_onehot_state_write[1]_i_1_n_0 ;
+  wire \FSM_onehot_state_write[2]_i_1_n_0 ;
+  wire \FSM_onehot_state_write_reg_n_0_[1] ;
+  wire \FSM_onehot_state_write_reg_n_0_[2] ;
+  wire \FSM_sequential_state_read[0]_i_1_n_0 ;
+  wire \FSM_sequential_state_read[1]_i_1_n_0 ;
+  wire [63:0]Input1;
+  wire [63:0]Input2;
+  wire [0:0]Input3;
+  wire [0:0]Input4;
+  wire \axi_araddr[2]_i_1_n_0 ;
+  wire \axi_araddr[3]_i_1_n_0 ;
+  wire \axi_araddr[4]_i_1_n_0 ;
+  wire \axi_araddr[4]_i_2_n_0 ;
+  wire axi_arready_i_1_n_0;
+  wire axi_arready_reg_0;
+  wire axi_awready_i_1_n_0;
+  wire axi_awready_i_2_n_0;
+  wire axi_awready_reg_0;
+  wire axi_bvalid_i_1_n_0;
+  wire axi_bvalid_i_2_n_0;
+  wire axi_bvalid_i_3_n_0;
+  wire axi_rvalid_i_1_n_0;
+  wire axi_rvalid_reg_0;
+  wire axi_wready;
+  wire axi_wready_i_1_n_0;
+  wire s00_axi_aclk;
+  wire [2:0]s00_axi_araddr;
+  wire s00_axi_aresetn;
+  wire s00_axi_arvalid;
+  wire s00_axi_awvalid;
+  wire s00_axi_bready;
+  wire s00_axi_bvalid;
+  wire [31:0]s00_axi_rdata;
+  wire \s00_axi_rdata[0]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[10]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[11]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[12]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[13]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[14]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[15]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[16]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[17]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[18]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[19]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[1]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[20]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[21]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[22]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[23]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[24]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[25]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[26]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[27]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[28]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[29]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[2]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[30]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[31]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[3]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[4]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[5]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[6]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[7]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[8]_INST_0_i_1_n_0 ;
+  wire \s00_axi_rdata[9]_INST_0_i_1_n_0 ;
+  wire s00_axi_rready;
+  wire s00_axi_wready;
+  wire s00_axi_wvalid;
+  wire [2:0]sel0;
+  wire [1:0]state_read;
+
+  LUT6 #(
+    .INIT(64'hFFFFBFAAFFFFBF00)) 
+    \FSM_onehot_state_write[1]_i_1 
+       (.I0(s00_axi_wvalid),
+        .I1(s00_axi_awvalid),
+        .I2(axi_awready_reg_0),
+        .I3(\FSM_onehot_state_write_reg_n_0_[1] ),
+        .I4(axi_wready),
+        .I5(\FSM_onehot_state_write_reg_n_0_[2] ),
+        .O(\FSM_onehot_state_write[1]_i_1_n_0 ));
+  LUT5 #(
+    .INIT(32'h0F0F0800)) 
+    \FSM_onehot_state_write[2]_i_1 
+       (.I0(axi_awready_reg_0),
+        .I1(s00_axi_awvalid),
+        .I2(s00_axi_wvalid),
+        .I3(\FSM_onehot_state_write_reg_n_0_[1] ),
+        .I4(\FSM_onehot_state_write_reg_n_0_[2] ),
+        .O(\FSM_onehot_state_write[2]_i_1_n_0 ));
+  (* FSM_ENCODED_STATES = "idle:001,wdata:100,waddr:010" *) 
+  FDSE #(
+    .INIT(1'b1)) 
+    \FSM_onehot_state_write_reg[0] 
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(1'b0),
+        .Q(axi_wready),
+        .S(axi_awready_i_1_n_0));
+  (* FSM_ENCODED_STATES = "idle:001,wdata:100,waddr:010" *) 
+  FDRE #(
+    .INIT(1'b0)) 
+    \FSM_onehot_state_write_reg[1] 
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(\FSM_onehot_state_write[1]_i_1_n_0 ),
+        .Q(\FSM_onehot_state_write_reg_n_0_[1] ),
+        .R(axi_awready_i_1_n_0));
+  (* FSM_ENCODED_STATES = "idle:001,wdata:100,waddr:010" *) 
+  FDRE #(
+    .INIT(1'b0)) 
+    \FSM_onehot_state_write_reg[2] 
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(\FSM_onehot_state_write[2]_i_1_n_0 ),
+        .Q(\FSM_onehot_state_write_reg_n_0_[2] ),
+        .R(axi_awready_i_1_n_0));
+  LUT6 #(
+    .INIT(64'hFFFFF0007777FFFF)) 
+    \FSM_sequential_state_read[0]_i_1 
+       (.I0(s00_axi_arvalid),
+        .I1(axi_arready_reg_0),
+        .I2(s00_axi_rready),
+        .I3(axi_rvalid_reg_0),
+        .I4(state_read[0]),
+        .I5(state_read[1]),
+        .O(\FSM_sequential_state_read[0]_i_1_n_0 ));
+  LUT6 #(
+    .INIT(64'hFFFF0FFF88880000)) 
+    \FSM_sequential_state_read[1]_i_1 
+       (.I0(axi_arready_reg_0),
+        .I1(s00_axi_arvalid),
+        .I2(s00_axi_rready),
+        .I3(axi_rvalid_reg_0),
+        .I4(state_read[0]),
+        .I5(state_read[1]),
+        .O(\FSM_sequential_state_read[1]_i_1_n_0 ));
+  (* FSM_ENCODED_STATES = "idle:00,rdata:10,raddr:01" *) 
+  FDRE \FSM_sequential_state_read_reg[0] 
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(\FSM_sequential_state_read[0]_i_1_n_0 ),
+        .Q(state_read[0]),
+        .R(axi_awready_i_1_n_0));
+  (* FSM_ENCODED_STATES = "idle:00,rdata:10,raddr:01" *) 
+  FDRE \FSM_sequential_state_read_reg[1] 
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(\FSM_sequential_state_read[1]_i_1_n_0 ),
+        .Q(state_read[1]),
+        .R(axi_awready_i_1_n_0));
+  LUT3 #(
+    .INIT(8'hB8)) 
+    \axi_araddr[2]_i_1 
+       (.I0(s00_axi_araddr[0]),
+        .I1(\axi_araddr[4]_i_2_n_0 ),
+        .I2(sel0[0]),
+        .O(\axi_araddr[2]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT3 #(
+    .INIT(8'hB8)) 
+    \axi_araddr[3]_i_1 
+       (.I0(s00_axi_araddr[1]),
+        .I1(\axi_araddr[4]_i_2_n_0 ),
+        .I2(sel0[1]),
+        .O(\axi_araddr[3]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair0" *) 
+  LUT3 #(
+    .INIT(8'hB8)) 
+    \axi_araddr[4]_i_1 
+       (.I0(s00_axi_araddr[2]),
+        .I1(\axi_araddr[4]_i_2_n_0 ),
+        .I2(sel0[2]),
+        .O(\axi_araddr[4]_i_1_n_0 ));
+  LUT5 #(
+    .INIT(32'h00008000)) 
+    \axi_araddr[4]_i_2 
+       (.I0(s00_axi_aresetn),
+        .I1(axi_arready_reg_0),
+        .I2(s00_axi_arvalid),
+        .I3(state_read[0]),
+        .I4(state_read[1]),
+        .O(\axi_araddr[4]_i_2_n_0 ));
+  FDRE \axi_araddr_reg[2] 
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(\axi_araddr[2]_i_1_n_0 ),
+        .Q(sel0[0]),
+        .R(1'b0));
+  FDRE \axi_araddr_reg[3] 
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(\axi_araddr[3]_i_1_n_0 ),
+        .Q(sel0[1]),
+        .R(1'b0));
+  FDRE \axi_araddr_reg[4] 
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(\axi_araddr[4]_i_1_n_0 ),
+        .Q(sel0[2]),
+        .R(1'b0));
+  LUT6 #(
+    .INIT(64'hC4C4C4C4FFCFCFCF)) 
+    axi_arready_i_1
+       (.I0(s00_axi_arvalid),
+        .I1(axi_arready_reg_0),
+        .I2(state_read[1]),
+        .I3(s00_axi_rready),
+        .I4(axi_rvalid_reg_0),
+        .I5(state_read[0]),
+        .O(axi_arready_i_1_n_0));
+  FDRE axi_arready_reg
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(axi_arready_i_1_n_0),
+        .Q(axi_arready_reg_0),
+        .R(axi_awready_i_1_n_0));
+  LUT1 #(
+    .INIT(2'h1)) 
+    axi_awready_i_1
+       (.I0(s00_axi_aresetn),
+        .O(axi_awready_i_1_n_0));
+  LUT6 #(
+    .INIT(64'hFAFFEAEAFFFFEAEA)) 
+    axi_awready_i_2
+       (.I0(axi_wready),
+        .I1(\FSM_onehot_state_write_reg_n_0_[2] ),
+        .I2(s00_axi_wvalid),
+        .I3(\FSM_onehot_state_write_reg_n_0_[1] ),
+        .I4(axi_awready_reg_0),
+        .I5(s00_axi_awvalid),
+        .O(axi_awready_i_2_n_0));
+  FDRE axi_awready_reg
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(axi_awready_i_2_n_0),
+        .Q(axi_awready_reg_0),
+        .R(axi_awready_i_1_n_0));
+  LUT6 #(
+    .INIT(64'hAAA8ABA8BB88BB88)) 
+    axi_bvalid_i_1
+       (.I0(axi_bvalid_i_2_n_0),
+        .I1(axi_bvalid_i_3_n_0),
+        .I2(s00_axi_wvalid),
+        .I3(s00_axi_bvalid),
+        .I4(s00_axi_bready),
+        .I5(\FSM_onehot_state_write_reg_n_0_[2] ),
+        .O(axi_bvalid_i_1_n_0));
+  LUT6 #(
+    .INIT(64'hFAEAEAEAEAEAEAEA)) 
+    axi_bvalid_i_2
+       (.I0(axi_wready),
+        .I1(\FSM_onehot_state_write_reg_n_0_[2] ),
+        .I2(s00_axi_wvalid),
+        .I3(\FSM_onehot_state_write_reg_n_0_[1] ),
+        .I4(s00_axi_awvalid),
+        .I5(axi_awready_reg_0),
+        .O(axi_bvalid_i_2_n_0));
+  LUT6 #(
+    .INIT(64'hAA80808080808080)) 
+    axi_bvalid_i_3
+       (.I0(\FSM_onehot_state_write_reg_n_0_[1] ),
+        .I1(s00_axi_bvalid),
+        .I2(s00_axi_bready),
+        .I3(axi_awready_reg_0),
+        .I4(s00_axi_awvalid),
+        .I5(s00_axi_wvalid),
+        .O(axi_bvalid_i_3_n_0));
+  FDRE axi_bvalid_reg
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(axi_bvalid_i_1_n_0),
+        .Q(s00_axi_bvalid),
+        .R(axi_awready_i_1_n_0));
+  LUT6 #(
+    .INIT(64'hF0FFFFFF00800080)) 
+    axi_rvalid_i_1
+       (.I0(axi_arready_reg_0),
+        .I1(s00_axi_arvalid),
+        .I2(state_read[0]),
+        .I3(state_read[1]),
+        .I4(s00_axi_rready),
+        .I5(axi_rvalid_reg_0),
+        .O(axi_rvalid_i_1_n_0));
+  FDRE axi_rvalid_reg
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(axi_rvalid_i_1_n_0),
+        .Q(axi_rvalid_reg_0),
+        .R(axi_awready_i_1_n_0));
+  LUT2 #(
+    .INIT(4'hE)) 
+    axi_wready_i_1
+       (.I0(axi_wready),
+        .I1(s00_axi_wready),
+        .O(axi_wready_i_1_n_0));
+  FDRE axi_wready_reg
+       (.C(s00_axi_aclk),
+        .CE(1'b1),
+        .D(axi_wready_i_1_n_0),
+        .Q(s00_axi_wready),
+        .R(axi_awready_i_1_n_0));
+  LUT6 #(
+    .INIT(64'h3A0A3A3A3A0A0A0A)) 
+    \s00_axi_rdata[0]_INST_0 
+       (.I0(\s00_axi_rdata[0]_INST_0_i_1_n_0 ),
+        .I1(sel0[1]),
+        .I2(sel0[2]),
+        .I3(Input4),
+        .I4(sel0[0]),
+        .I5(Input3),
+        .O(s00_axi_rdata[0]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[0]_INST_0_i_1 
+       (.I0(Input2[0]),
+        .I1(Input2[32]),
+        .I2(sel0[1]),
+        .I3(Input1[0]),
+        .I4(sel0[0]),
+        .I5(Input1[32]),
+        .O(\s00_axi_rdata[0]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[10]_INST_0 
+       (.I0(\s00_axi_rdata[10]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[10]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[10]_INST_0_i_1 
+       (.I0(Input2[10]),
+        .I1(Input2[42]),
+        .I2(sel0[1]),
+        .I3(Input1[10]),
+        .I4(sel0[0]),
+        .I5(Input1[42]),
+        .O(\s00_axi_rdata[10]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[11]_INST_0 
+       (.I0(\s00_axi_rdata[11]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[11]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[11]_INST_0_i_1 
+       (.I0(Input2[11]),
+        .I1(Input2[43]),
+        .I2(sel0[1]),
+        .I3(Input1[11]),
+        .I4(sel0[0]),
+        .I5(Input1[43]),
+        .O(\s00_axi_rdata[11]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[12]_INST_0 
+       (.I0(\s00_axi_rdata[12]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[12]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[12]_INST_0_i_1 
+       (.I0(Input2[12]),
+        .I1(Input2[44]),
+        .I2(sel0[1]),
+        .I3(Input1[12]),
+        .I4(sel0[0]),
+        .I5(Input1[44]),
+        .O(\s00_axi_rdata[12]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[13]_INST_0 
+       (.I0(\s00_axi_rdata[13]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[13]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[13]_INST_0_i_1 
+       (.I0(Input2[13]),
+        .I1(Input2[45]),
+        .I2(sel0[1]),
+        .I3(Input1[13]),
+        .I4(sel0[0]),
+        .I5(Input1[45]),
+        .O(\s00_axi_rdata[13]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[14]_INST_0 
+       (.I0(\s00_axi_rdata[14]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[14]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[14]_INST_0_i_1 
+       (.I0(Input2[14]),
+        .I1(Input2[46]),
+        .I2(sel0[1]),
+        .I3(Input1[14]),
+        .I4(sel0[0]),
+        .I5(Input1[46]),
+        .O(\s00_axi_rdata[14]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[15]_INST_0 
+       (.I0(\s00_axi_rdata[15]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[15]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[15]_INST_0_i_1 
+       (.I0(Input2[15]),
+        .I1(Input2[47]),
+        .I2(sel0[1]),
+        .I3(Input1[15]),
+        .I4(sel0[0]),
+        .I5(Input1[47]),
+        .O(\s00_axi_rdata[15]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[16]_INST_0 
+       (.I0(\s00_axi_rdata[16]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[16]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[16]_INST_0_i_1 
+       (.I0(Input2[16]),
+        .I1(Input2[48]),
+        .I2(sel0[1]),
+        .I3(Input1[16]),
+        .I4(sel0[0]),
+        .I5(Input1[48]),
+        .O(\s00_axi_rdata[16]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[17]_INST_0 
+       (.I0(\s00_axi_rdata[17]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[17]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[17]_INST_0_i_1 
+       (.I0(Input2[17]),
+        .I1(Input2[49]),
+        .I2(sel0[1]),
+        .I3(Input1[17]),
+        .I4(sel0[0]),
+        .I5(Input1[49]),
+        .O(\s00_axi_rdata[17]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[18]_INST_0 
+       (.I0(\s00_axi_rdata[18]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[18]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[18]_INST_0_i_1 
+       (.I0(Input2[18]),
+        .I1(Input2[50]),
+        .I2(sel0[1]),
+        .I3(Input1[18]),
+        .I4(sel0[0]),
+        .I5(Input1[50]),
+        .O(\s00_axi_rdata[18]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[19]_INST_0 
+       (.I0(\s00_axi_rdata[19]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[19]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[19]_INST_0_i_1 
+       (.I0(Input2[19]),
+        .I1(Input2[51]),
+        .I2(sel0[1]),
+        .I3(Input1[19]),
+        .I4(sel0[0]),
+        .I5(Input1[51]),
+        .O(\s00_axi_rdata[19]_INST_0_i_1_n_0 ));
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[1]_INST_0 
+       (.I0(\s00_axi_rdata[1]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[1]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[1]_INST_0_i_1 
+       (.I0(Input2[1]),
+        .I1(Input2[33]),
+        .I2(sel0[1]),
+        .I3(Input1[1]),
+        .I4(sel0[0]),
+        .I5(Input1[33]),
+        .O(\s00_axi_rdata[1]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[20]_INST_0 
+       (.I0(\s00_axi_rdata[20]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[20]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[20]_INST_0_i_1 
+       (.I0(Input2[20]),
+        .I1(Input2[52]),
+        .I2(sel0[1]),
+        .I3(Input1[20]),
+        .I4(sel0[0]),
+        .I5(Input1[52]),
+        .O(\s00_axi_rdata[20]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[21]_INST_0 
+       (.I0(\s00_axi_rdata[21]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[21]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[21]_INST_0_i_1 
+       (.I0(Input2[21]),
+        .I1(Input2[53]),
+        .I2(sel0[1]),
+        .I3(Input1[21]),
+        .I4(sel0[0]),
+        .I5(Input1[53]),
+        .O(\s00_axi_rdata[21]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[22]_INST_0 
+       (.I0(\s00_axi_rdata[22]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[22]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[22]_INST_0_i_1 
+       (.I0(Input2[22]),
+        .I1(Input2[54]),
+        .I2(sel0[1]),
+        .I3(Input1[22]),
+        .I4(sel0[0]),
+        .I5(Input1[54]),
+        .O(\s00_axi_rdata[22]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[23]_INST_0 
+       (.I0(\s00_axi_rdata[23]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[23]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[23]_INST_0_i_1 
+       (.I0(Input2[23]),
+        .I1(Input2[55]),
+        .I2(sel0[1]),
+        .I3(Input1[23]),
+        .I4(sel0[0]),
+        .I5(Input1[55]),
+        .O(\s00_axi_rdata[23]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[24]_INST_0 
+       (.I0(\s00_axi_rdata[24]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[24]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[24]_INST_0_i_1 
+       (.I0(Input2[24]),
+        .I1(Input2[56]),
+        .I2(sel0[1]),
+        .I3(Input1[24]),
+        .I4(sel0[0]),
+        .I5(Input1[56]),
+        .O(\s00_axi_rdata[24]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[25]_INST_0 
+       (.I0(\s00_axi_rdata[25]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[25]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[25]_INST_0_i_1 
+       (.I0(Input2[25]),
+        .I1(Input2[57]),
+        .I2(sel0[1]),
+        .I3(Input1[25]),
+        .I4(sel0[0]),
+        .I5(Input1[57]),
+        .O(\s00_axi_rdata[25]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[26]_INST_0 
+       (.I0(\s00_axi_rdata[26]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[26]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[26]_INST_0_i_1 
+       (.I0(Input2[26]),
+        .I1(Input2[58]),
+        .I2(sel0[1]),
+        .I3(Input1[26]),
+        .I4(sel0[0]),
+        .I5(Input1[58]),
+        .O(\s00_axi_rdata[26]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair3" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[27]_INST_0 
+       (.I0(\s00_axi_rdata[27]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[27]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[27]_INST_0_i_1 
+       (.I0(Input2[27]),
+        .I1(Input2[59]),
+        .I2(sel0[1]),
+        .I3(Input1[27]),
+        .I4(sel0[0]),
+        .I5(Input1[59]),
+        .O(\s00_axi_rdata[27]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[28]_INST_0 
+       (.I0(\s00_axi_rdata[28]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[28]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[28]_INST_0_i_1 
+       (.I0(Input2[28]),
+        .I1(Input2[60]),
+        .I2(sel0[1]),
+        .I3(Input1[28]),
+        .I4(sel0[0]),
+        .I5(Input1[60]),
+        .O(\s00_axi_rdata[28]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair2" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[29]_INST_0 
+       (.I0(\s00_axi_rdata[29]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[29]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[29]_INST_0_i_1 
+       (.I0(Input2[29]),
+        .I1(Input2[61]),
+        .I2(sel0[1]),
+        .I3(Input1[29]),
+        .I4(sel0[0]),
+        .I5(Input1[61]),
+        .O(\s00_axi_rdata[29]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair15" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[2]_INST_0 
+       (.I0(\s00_axi_rdata[2]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[2]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[2]_INST_0_i_1 
+       (.I0(Input2[2]),
+        .I1(Input2[34]),
+        .I2(sel0[1]),
+        .I3(Input1[2]),
+        .I4(sel0[0]),
+        .I5(Input1[34]),
+        .O(\s00_axi_rdata[2]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[30]_INST_0 
+       (.I0(\s00_axi_rdata[30]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[30]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[30]_INST_0_i_1 
+       (.I0(Input2[30]),
+        .I1(Input2[62]),
+        .I2(sel0[1]),
+        .I3(Input1[30]),
+        .I4(sel0[0]),
+        .I5(Input1[62]),
+        .O(\s00_axi_rdata[30]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair1" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[31]_INST_0 
+       (.I0(\s00_axi_rdata[31]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[31]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[31]_INST_0_i_1 
+       (.I0(Input2[31]),
+        .I1(Input2[63]),
+        .I2(sel0[1]),
+        .I3(Input1[31]),
+        .I4(sel0[0]),
+        .I5(Input1[63]),
+        .O(\s00_axi_rdata[31]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair15" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[3]_INST_0 
+       (.I0(\s00_axi_rdata[3]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[3]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[3]_INST_0_i_1 
+       (.I0(Input2[3]),
+        .I1(Input2[35]),
+        .I2(sel0[1]),
+        .I3(Input1[3]),
+        .I4(sel0[0]),
+        .I5(Input1[35]),
+        .O(\s00_axi_rdata[3]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[4]_INST_0 
+       (.I0(\s00_axi_rdata[4]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[4]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[4]_INST_0_i_1 
+       (.I0(Input2[4]),
+        .I1(Input2[36]),
+        .I2(sel0[1]),
+        .I3(Input1[4]),
+        .I4(sel0[0]),
+        .I5(Input1[36]),
+        .O(\s00_axi_rdata[4]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[5]_INST_0 
+       (.I0(\s00_axi_rdata[5]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[5]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[5]_INST_0_i_1 
+       (.I0(Input2[5]),
+        .I1(Input2[37]),
+        .I2(sel0[1]),
+        .I3(Input1[5]),
+        .I4(sel0[0]),
+        .I5(Input1[37]),
+        .O(\s00_axi_rdata[5]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[6]_INST_0 
+       (.I0(\s00_axi_rdata[6]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[6]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[6]_INST_0_i_1 
+       (.I0(Input2[6]),
+        .I1(Input2[38]),
+        .I2(sel0[1]),
+        .I3(Input1[6]),
+        .I4(sel0[0]),
+        .I5(Input1[38]),
+        .O(\s00_axi_rdata[6]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[7]_INST_0 
+       (.I0(\s00_axi_rdata[7]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[7]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[7]_INST_0_i_1 
+       (.I0(Input2[7]),
+        .I1(Input2[39]),
+        .I2(sel0[1]),
+        .I3(Input1[7]),
+        .I4(sel0[0]),
+        .I5(Input1[39]),
+        .O(\s00_axi_rdata[7]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[8]_INST_0 
+       (.I0(\s00_axi_rdata[8]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[8]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[8]_INST_0_i_1 
+       (.I0(Input2[8]),
+        .I1(Input2[40]),
+        .I2(sel0[1]),
+        .I3(Input1[8]),
+        .I4(sel0[0]),
+        .I5(Input1[40]),
+        .O(\s00_axi_rdata[8]_INST_0_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  LUT2 #(
+    .INIT(4'h2)) 
+    \s00_axi_rdata[9]_INST_0 
+       (.I0(\s00_axi_rdata[9]_INST_0_i_1_n_0 ),
+        .I1(sel0[2]),
+        .O(s00_axi_rdata[9]));
+  LUT6 #(
+    .INIT(64'hAFA0CFCFAFA0C0C0)) 
+    \s00_axi_rdata[9]_INST_0_i_1 
+       (.I0(Input2[9]),
+        .I1(Input2[41]),
+        .I2(sel0[1]),
+        .I3(Input1[9]),
+        .I4(sel0[0]),
+        .I5(Input1[41]),
+        .O(\s00_axi_rdata[9]_INST_0_i_1_n_0 ));
+endmodule
+`ifndef GLBL
+`define GLBL
+`timescale  1 ps / 1 ps
+
+module glbl ();
+
+    parameter ROC_WIDTH = 100000;
+    parameter TOC_WIDTH = 0;
+    parameter GRES_WIDTH = 10000;
+    parameter GRES_START = 10000;
+
+//--------   STARTUP Globals --------------
+    wire GSR;
+    wire GTS;
+    wire GWE;
+    wire PRLD;
+    wire GRESTORE;
+    tri1 p_up_tmp;
+    tri (weak1, strong0) PLL_LOCKG = p_up_tmp;
+
+    wire PROGB_GLBL;
+    wire CCLKO_GLBL;
+    wire FCSBO_GLBL;
+    wire [3:0] DO_GLBL;
+    wire [3:0] DI_GLBL;
+   
+    reg GSR_int;
+    reg GTS_int;
+    reg PRLD_int;
+    reg GRESTORE_int;
+
+//--------   JTAG Globals --------------
+    wire JTAG_TDO_GLBL;
+    wire JTAG_TCK_GLBL;
+    wire JTAG_TDI_GLBL;
+    wire JTAG_TMS_GLBL;
+    wire JTAG_TRST_GLBL;
+
+    reg JTAG_CAPTURE_GLBL;
+    reg JTAG_RESET_GLBL;
+    reg JTAG_SHIFT_GLBL;
+    reg JTAG_UPDATE_GLBL;
+    reg JTAG_RUNTEST_GLBL;
+
+    reg JTAG_SEL1_GLBL = 0;
+    reg JTAG_SEL2_GLBL = 0 ;
+    reg JTAG_SEL3_GLBL = 0;
+    reg JTAG_SEL4_GLBL = 0;
+
+    reg JTAG_USER_TDO1_GLBL = 1'bz;
+    reg JTAG_USER_TDO2_GLBL = 1'bz;
+    reg JTAG_USER_TDO3_GLBL = 1'bz;
+    reg JTAG_USER_TDO4_GLBL = 1'bz;
+
+    assign (strong1, weak0) GSR = GSR_int;
+    assign (strong1, weak0) GTS = GTS_int;
+    assign (weak1, weak0) PRLD = PRLD_int;
+    assign (strong1, weak0) GRESTORE = GRESTORE_int;
+
+    initial begin
+	GSR_int = 1'b1;
+	PRLD_int = 1'b1;
+	#(ROC_WIDTH)
+	GSR_int = 1'b0;
+	PRLD_int = 1'b0;
+    end
+
+    initial begin
+	GTS_int = 1'b1;
+	#(TOC_WIDTH)
+	GTS_int = 1'b0;
+    end
+
+    initial begin 
+	GRESTORE_int = 1'b0;
+	#(GRES_START);
+	GRESTORE_int = 1'b1;
+	#(GRES_WIDTH);
+	GRESTORE_int = 1'b0;
+    end
+
+endmodule
+`endif

@@ -1,0 +1,29 @@
+Time resolution is 1 ps
+Note: ===== Starting AXI Register Test =====
+Time: 150 ns  Iteration: 0  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Reading address 0x00...
+Time: 150 ns  Iteration: 0  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Read 0x00: 0
+Time: 165 ns  Iteration: 1  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Reading address 0x04...
+Time: 185 ns  Iteration: 0  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Read 0x04: 8
+Time: 195 ns  Iteration: 1  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Reading address 0x0C (holdover)...
+Time: 215 ns  Iteration: 0  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Read 0x0C: 0
+Time: 225 ns  Iteration: 1  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Reading address 0x14 (phase_error)...
+Time: 245 ns  Iteration: 0  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Read 0x14: 0
+Time: 255 ns  Iteration: 1  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Reading address 0x18 (NCO)...
+Time: 275 ns  Iteration: 0  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Read 0x18: 0x028F5C28
+Time: 285 ns  Iteration: 1  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Reading address 0x1C (pps_valid)...
+Time: 305 ns  Iteration: 0  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Read 0x1C: 0
+Time: 315 ns  Iteration: 1  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd
+Note: Waiting 1000 cycles...
+Time: 335 ns  Iteration: 0  Process: /myreg_tb/stim_proc  File: C:/Users/Faisal/synchron/synchron.srcs/sim_1/new/myreg_tb.vhd

@@ -1,0 +1,355 @@
+
+*** Running vivado
+    with args -log board_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source board_wrapper.tcl
+
+
+
+****** Vivado v2025.1.1 (64-bit)
+  **** SW Build 6233196 on Thu Sep 11 21:27:30 MDT 2025
+  **** IP Build 6232796 on Fri Sep 12 01:46:16 MDT 2025
+  **** SharedData Build 6233195 on Thu Sep 11 17:56:43 MDT 2025
+  **** Start of session at: Sun Dec 14 01:53:23 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source board_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 506.949 ; gain = 215.168
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/Faisal/ip_repo/myreg_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1.1/Vivado/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental C:/Users/Faisal/synchron/synchron.srcs/utils_1/imports/synth_1/hardware_pll.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Faisal/synchron/synchron.srcs/utils_1/imports/synth_1/hardware_pll.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top board_wrapper -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 11600
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1220.727 ; gain = 487.801
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'board_wrapper' [C:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/hdl/board_wrapper.vhd:24]
+INFO: [Synth 8-3491] module 'board' declared at 'c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1471' bound to instance 'board_i' of component 'board' [C:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/hdl/board_wrapper.vhd:34]
+INFO: [Synth 8-638] synthesizing module 'board' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1484]
+INFO: [Synth 8-3491] module 'board_clk_wiz_0_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_clk_wiz_0_0_stub.vhdl:6' bound to instance 'clk_wiz_0' of component 'board_clk_wiz_0_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1798]
+INFO: [Synth 8-638] synthesizing module 'board_clk_wiz_0_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_clk_wiz_0_0_stub.vhdl:18]
+INFO: [Synth 8-3491] module 'board_hardware_pll_0_2' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_hardware_pll_0_2_stub.vhdl:6' bound to instance 'hardware_pll_0' of component 'board_hardware_pll_0_2' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1805]
+INFO: [Synth 8-638] synthesizing module 'board_hardware_pll_0_2' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_hardware_pll_0_2_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'board_mdm_1_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_mdm_1_0_stub.vhdl:6' bound to instance 'mdm_1' of component 'board_mdm_1_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1816]
+INFO: [Synth 8-638] synthesizing module 'board_mdm_1_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_mdm_1_0_stub.vhdl:48]
+INFO: [Synth 8-3491] module 'board_microblaze_0_3' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_microblaze_0_3_stub.vhdl:6' bound to instance 'microblaze_0' of component 'board_microblaze_0_3' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1849]
+INFO: [Synth 8-638] synthesizing module 'board_microblaze_0_3' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_microblaze_0_3_stub.vhdl:70]
+INFO: [Synth 8-638] synthesizing module 'board_microblaze_0_axi_periph_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1054]
+INFO: [Synth 8-638] synthesizing module 'm00_couplers_imp_1W4G1VF' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:58]
+INFO: [Synth 8-256] done synthesizing module 'm00_couplers_imp_1W4G1VF' (0#1) [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:58]
+INFO: [Synth 8-638] synthesizing module 'm01_couplers_imp_L82MJ7' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:163]
+INFO: [Synth 8-256] done synthesizing module 'm01_couplers_imp_L82MJ7' (0#1) [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:163]
+INFO: [Synth 8-638] synthesizing module 'm02_couplers_imp_PT2PYI' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:274]
+INFO: [Synth 8-256] done synthesizing module 'm02_couplers_imp_PT2PYI' (0#1) [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:274]
+INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_19HK61C' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:901]
+INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_19HK61C' (0#1) [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:901]
+INFO: [Synth 8-3491] module 'board_microblaze_0_axi_periph_imp_xbar_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_microblaze_0_axi_periph_imp_xbar_0_stub.vhdl:6' bound to instance 'xbar' of component 'board_microblaze_0_axi_periph_imp_xbar_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1352]
+INFO: [Synth 8-638] synthesizing module 'board_microblaze_0_axi_periph_imp_xbar_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_microblaze_0_axi_periph_imp_xbar_0_stub.vhdl:58]
+INFO: [Synth 8-256] done synthesizing module 'board_microblaze_0_axi_periph_0' (0#1) [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1054]
+INFO: [Synth 8-638] synthesizing module 'microblaze_0_local_memory_imp_MTNCAX' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:364]
+INFO: [Synth 8-3491] module 'board_dlmb_bram_if_cntlr_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_dlmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'dlmb_bram_if_cntlr' of component 'board_dlmb_bram_if_cntlr_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:536]
+INFO: [Synth 8-638] synthesizing module 'board_dlmb_bram_if_cntlr_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_dlmb_bram_if_cntlr_0_stub.vhdl:38]
+INFO: [Synth 8-3491] module 'board_dlmb_v10_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_dlmb_v10_0_stub.vhdl:6' bound to instance 'dlmb_v10' of component 'board_dlmb_v10_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:590]
+INFO: [Synth 8-638] synthesizing module 'board_dlmb_v10_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_dlmb_v10_0_stub.vhdl:43]
+INFO: [Synth 8-3491] module 'board_ilmb_bram_if_cntlr_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_ilmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'ilmb_bram_if_cntlr' of component 'board_ilmb_bram_if_cntlr_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:618]
+INFO: [Synth 8-638] synthesizing module 'board_ilmb_bram_if_cntlr_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_ilmb_bram_if_cntlr_0_stub.vhdl:38]
+INFO: [Synth 8-3491] module 'board_ilmb_v10_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_ilmb_v10_0_stub.vhdl:6' bound to instance 'ilmb_v10' of component 'board_ilmb_v10_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:672]
+INFO: [Synth 8-638] synthesizing module 'board_ilmb_v10_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_ilmb_v10_0_stub.vhdl:43]
+INFO: [Synth 8-3491] module 'board_lmb_bram_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_lmb_bram_0_stub.vhdl:6' bound to instance 'lmb_bram' of component 'board_lmb_bram_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:700]
+INFO: [Synth 8-638] synthesizing module 'board_lmb_bram_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_lmb_bram_0_stub.vhdl:34]
+INFO: [Synth 8-256] done synthesizing module 'microblaze_0_local_memory_imp_MTNCAX' (0#1) [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:364]
+INFO: [Synth 8-3491] module 'board_myreg_0_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_myreg_0_0_stub.vhdl:6' bound to instance 'myreg_0' of component 'board_myreg_0_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:2015]
+INFO: [Synth 8-638] synthesizing module 'board_myreg_0_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_myreg_0_0_stub.vhdl:46]
+INFO: [Synth 8-3491] module 'board_pps_capture_0_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_pps_capture_0_0_stub.vhdl:6' bound to instance 'pps_capture_0' of component 'board_pps_capture_0_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:2046]
+INFO: [Synth 8-638] synthesizing module 'board_pps_capture_0_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_pps_capture_0_0_stub.vhdl:25]
+INFO: [Synth 8-3491] module 'board_ppus_generator_0_0' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_ppus_generator_0_0_stub.vhdl:6' bound to instance 'ppus_generator_0' of component 'board_ppus_generator_0_0' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:2054]
+INFO: [Synth 8-638] synthesizing module 'board_ppus_generator_0_0' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_ppus_generator_0_0_stub.vhdl:23]
+INFO: [Synth 8-3491] module 'board_proc_sys_reset_0_1' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_proc_sys_reset_0_1_stub.vhdl:6' bound to instance 'proc_sys_reset_0' of component 'board_proc_sys_reset_0_1' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:2060]
+INFO: [Synth 8-638] synthesizing module 'board_proc_sys_reset_0_1' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_proc_sys_reset_0_1_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'board_rst_clk_wiz_0_100M_1' declared at 'C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_rst_clk_wiz_0_100M_1_stub.vhdl:6' bound to instance 'rst_clk_wiz_0_100M' of component 'board_rst_clk_wiz_0_100M_1' [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:2073]
+INFO: [Synth 8-638] synthesizing module 'board_rst_clk_wiz_0_100M_1' [C:/Users/Faisal/synchron/synchron.runs/synth_1/.Xil/Vivado-14172-DESKTOP-44QBMCF/realtime/board_rst_clk_wiz_0_100M_1_stub.vhdl:28]
+INFO: [Synth 8-256] done synthesizing module 'board' (0#1) [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/synth/board.vhd:1484]
+INFO: [Synth 8-256] done synthesizing module 'board_wrapper' (0#1) [C:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/hdl/board_wrapper.vhd:24]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_19HK61C is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_19HK61C is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module s00_couplers_imp_19HK61C is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module s00_couplers_imp_19HK61C is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m02_couplers_imp_PT2PYI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m02_couplers_imp_PT2PYI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m02_couplers_imp_PT2PYI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m02_couplers_imp_PT2PYI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_L82MJ7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_L82MJ7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m01_couplers_imp_L82MJ7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m01_couplers_imp_L82MJ7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_1W4G1VF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_1W4G1VF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_1W4G1VF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_1W4G1VF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1336.781 ; gain = 603.855
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1336.781 ; gain = 603.855
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1336.781 ; gain = 603.855
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1336.781 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_clk_wiz_0_0/board_clk_wiz_0_0/board_clk_wiz_0_0_in_context.xdc] for cell 'board_i/clk_wiz_0'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_clk_wiz_0_0/board_clk_wiz_0_0/board_clk_wiz_0_0_in_context.xdc] for cell 'board_i/clk_wiz_0'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_ppus_generator_0_0/board_ppus_generator_0_0/board_ppus_generator_0_0_in_context.xdc] for cell 'board_i/ppus_generator_0'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_ppus_generator_0_0/board_ppus_generator_0_0/board_ppus_generator_0_0_in_context.xdc] for cell 'board_i/ppus_generator_0'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_pps_capture_0_0/board_pps_capture_0_0/board_pps_capture_0_0_in_context.xdc] for cell 'board_i/pps_capture_0'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_pps_capture_0_0/board_pps_capture_0_0/board_pps_capture_0_0_in_context.xdc] for cell 'board_i/pps_capture_0'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_hardware_pll_0_2/board_hardware_pll_0_2/board_hardware_pll_0_2_in_context.xdc] for cell 'board_i/hardware_pll_0'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_hardware_pll_0_2/board_hardware_pll_0_2/board_hardware_pll_0_2_in_context.xdc] for cell 'board_i/hardware_pll_0'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_rst_clk_wiz_0_100M_1/board_rst_clk_wiz_0_100M_1/board_proc_sys_reset_0_1_in_context.xdc] for cell 'board_i/rst_clk_wiz_0_100M'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_rst_clk_wiz_0_100M_1/board_rst_clk_wiz_0_100M_1/board_proc_sys_reset_0_1_in_context.xdc] for cell 'board_i/rst_clk_wiz_0_100M'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_proc_sys_reset_0_1/board_proc_sys_reset_0_1/board_proc_sys_reset_0_1_in_context.xdc] for cell 'board_i/proc_sys_reset_0'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_proc_sys_reset_0_1/board_proc_sys_reset_0_1/board_proc_sys_reset_0_1_in_context.xdc] for cell 'board_i/proc_sys_reset_0'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_microblaze_0_3/board_microblaze_0_3/board_microblaze_0_3_in_context.xdc] for cell 'board_i/microblaze_0'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_microblaze_0_3/board_microblaze_0_3/board_microblaze_0_3_in_context.xdc] for cell 'board_i/microblaze_0'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_dlmb_v10_0/board_dlmb_v10_0/board_ilmb_v10_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_dlmb_v10_0/board_dlmb_v10_0/board_ilmb_v10_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_ilmb_v10_0/board_ilmb_v10_0/board_ilmb_v10_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_ilmb_v10_0/board_ilmb_v10_0/board_ilmb_v10_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_dlmb_bram_if_cntlr_0/board_dlmb_bram_if_cntlr_0/board_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_dlmb_bram_if_cntlr_0/board_dlmb_bram_if_cntlr_0/board_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_ilmb_bram_if_cntlr_0/board_ilmb_bram_if_cntlr_0/board_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_ilmb_bram_if_cntlr_0/board_ilmb_bram_if_cntlr_0/board_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_lmb_bram_0/board_lmb_bram_0/board_lmb_bram_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_lmb_bram_0/board_lmb_bram_0/board_lmb_bram_0_in_context.xdc] for cell 'board_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_microblaze_0_axi_periph_imp_xbar_0/board_microblaze_0_axi_periph_imp_xbar_0/board_microblaze_0_axi_periph_imp_xbar_0_in_context.xdc] for cell 'board_i/microblaze_0_axi_periph/xbar'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_microblaze_0_axi_periph_imp_xbar_0/board_microblaze_0_axi_periph_imp_xbar_0/board_microblaze_0_axi_periph_imp_xbar_0_in_context.xdc] for cell 'board_i/microblaze_0_axi_periph/xbar'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_mdm_1_0/board_mdm_1_0/board_mdm_1_0_in_context.xdc] for cell 'board_i/mdm_1'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_mdm_1_0/board_mdm_1_0/board_mdm_1_0_in_context.xdc] for cell 'board_i/mdm_1'
+Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_myreg_0_0/board_myreg_0_0/board_myreg_0_0_in_context.xdc] for cell 'board_i/myreg_0'
+Finished Parsing XDC File [c:/Users/Faisal/synchron/synchron.gen/sources_1/bd/board/ip/board_myreg_0_0/board_myreg_0_0/board_myreg_0_0_in_context.xdc] for cell 'board_i/myreg_0'
+Parsing XDC File [C:/Users/Faisal/synchron/synchron.srcs/constrs_1/new/constraints.xdc]
+Finished Parsing XDC File [C:/Users/Faisal/synchron/synchron.srcs/constrs_1/new/constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Faisal/synchron/synchron.srcs/constrs_1/new/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/board_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/board_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [C:/Users/Faisal/synchron/synchron.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/Faisal/synchron/synchron.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1336.781 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1336.781 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'board_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1336.781 ; gain = 603.855
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1336.781 ; gain = 603.855
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1336.781 ; gain = 603.855
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1336.781 ; gain = 603.855
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port M00_ACLK in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module board_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1349.527 ; gain = 616.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1522.098 ; gain = 789.172
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1522.227 ; gain = 789.301
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1532.898 ; gain = 799.973
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1763.809 ; gain = 1030.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1763.809 ; gain = 1030.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1763.809 ; gain = 1030.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1763.809 ; gain = 1030.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1763.809 ; gain = 1030.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1763.809 ; gain = 1030.883
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-----------------------------------------+----------+
+|      |BlackBox name                            |Instances |
++------+-----------------------------------------+----------+
+|1     |board_microblaze_0_axi_periph_imp_xbar_0 |         1|
+|2     |board_clk_wiz_0_0                        |         1|
+|3     |board_hardware_pll_0_2                   |         1|
+|4     |board_mdm_1_0                            |         1|
+|5     |board_microblaze_0_3                     |         1|
+|6     |board_myreg_0_0                          |         1|
+|7     |board_pps_capture_0_0                    |         1|
+|8     |board_ppus_generator_0_0                 |         1|
+|9     |board_proc_sys_reset_0_1                 |         1|
+|10    |board_rst_clk_wiz_0_100M_1               |         1|
+|11    |board_dlmb_bram_if_cntlr_0               |         1|
+|12    |board_dlmb_v10_0                         |         1|
+|13    |board_ilmb_bram_if_cntlr_0               |         1|
+|14    |board_ilmb_v10_0                         |         1|
+|15    |board_lmb_bram_0                         |         1|
++------+-----------------------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------------------------+------+
+|      |Cell                                          |Count |
++------+----------------------------------------------+------+
+|1     |board_clk_wiz_0_0_bbox                        |     1|
+|2     |board_dlmb_bram_if_cntlr_0_bbox               |     1|
+|3     |board_dlmb_v10_0_bbox                         |     1|
+|4     |board_hardware_pll_0_2_bbox                   |     1|
+|5     |board_ilmb_bram_if_cntlr_0_bbox               |     1|
+|6     |board_ilmb_v10_0_bbox                         |     1|
+|7     |board_lmb_bram_0_bbox                         |     1|
+|8     |board_mdm_1_0_bbox                            |     1|
+|9     |board_microblaze_0_3_bbox                     |     1|
+|10    |board_microblaze_0_axi_periph_imp_xbar_0_bbox |     1|
+|11    |board_myreg_0_0_bbox                          |     1|
+|12    |board_pps_capture_0_0_bbox                    |     1|
+|13    |board_ppus_generator_0_0_bbox                 |     1|
+|14    |board_proc_sys_reset_0_1_bbox                 |     1|
+|15    |board_rst_clk_wiz_0_100M_1_bbox               |     1|
+|16    |IBUF                                          |     2|
+|17    |OBUF                                          |     1|
++------+----------------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1763.809 ; gain = 1030.883
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 9 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:26 . Memory (MB): peak = 1763.809 ; gain = 1030.883
+Synthesis Optimization Complete : Time (s): cpu = 00:00:25 ; elapsed = 00:00:28 . Memory (MB): peak = 1763.809 ; gain = 1030.883
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1772.949 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1776.625 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: ba7a4737
+INFO: [Common 17-83] Releasing license: Synthesis
+69 Infos, 34 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:29 ; elapsed = 00:00:51 . Memory (MB): peak = 1776.625 ; gain = 1229.027
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1776.625 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Faisal/synchron/synchron.runs/synth_1/board_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file board_wrapper_utilization_synth.rpt -pb board_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 14 01:54:37 2025...
